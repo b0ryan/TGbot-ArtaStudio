@@ -20,7 +20,7 @@
 | Файл | Назначение |
 |------|------------|
 | [DEPLOY.md](DEPLOY.md) | Развёртывание на Linux, systemd, автозапуск |
-| [ADMIN_GUIDE.txt](ADMIN_GUIDE.txt) | Инструкция администратору (Полина) |
+| `ADMIN_GUIDE.txt` | Инструкция администратору (в prod-архиве `pack-prod.mjs`, в git нет) |
 | [deploy/polina-bot.env.example](deploy/polina-bot.env.example) | Пример переменных окружения на сервере |
 | [scripts/pack-prod.mjs](scripts/pack-prod.mjs) | Сборка prod-архива без секретов |
 

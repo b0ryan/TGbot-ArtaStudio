@@ -202,4 +202,4 @@ node -v
 - [ ] `BOT_DB` указывает на `/var/lib/polina-bot/polina.sqlite3`  
 - [ ] `systemctl enable polina-bot` и `status` — **active (running)**  
 - [ ] В Telegram бот отвечает на `/start`  
-- [ ] Админу: см. `ADMIN_GUIDE.txt` в `/opt/polina-bot/`  
+- [ ] Админу: `ADMIN_GUIDE.txt` из prod-архива (не в git) — положить рядом с ботом при необходимости  

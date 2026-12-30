@@ -8,3 +8,4 @@ dist/
 scripts/.smoke.sqlite3
 scripts/.dbg.sqlite3
 .cursor/
+ADMIN_GUIDE.txt
