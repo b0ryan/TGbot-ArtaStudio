@@ -1,0 +1,10 @@
+.env
+.env.local
+.env_test
+.env.test
+.polina-bot.lock
+dist/
+*.sqlite3
+scripts/.smoke.sqlite3
+scripts/.dbg.sqlite3
+.cursor/

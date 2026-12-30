@@ -1,0 +1,17 @@
+[Unit]
+Description=Polina Arta Telegram bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=polina
+WorkingDirectory=/opt/polina-bot
+EnvironmentFile=/etc/polina-bot.env
+Environment=BOT_DB=/var/lib/polina-bot/polina.sqlite3
+ExecStart=/usr/bin/node /opt/polina-bot/bot.mjs
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
