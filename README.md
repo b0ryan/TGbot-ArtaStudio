@@ -19,6 +19,7 @@
 
 | Файл | Назначение |
 |------|------------|
+| [ROADMAP.md](ROADMAP.md) | Что сделано и идеи на будущее |
 | [DEPLOY.md](DEPLOY.md) | Развёртывание на Linux, systemd, автозапуск |
 | `ADMIN_GUIDE.txt` | Инструкция администратору (в prod-архиве `pack-prod.mjs`, в git нет) |
 | [deploy/polina-bot.env.example](deploy/polina-bot.env.example) | Пример переменных окружения на сервере |
